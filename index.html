@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="index.html" name="export-filename"/>
+<title>Freela Agora</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#051424',
+            brandOrange: '#f97316',
+            cardBg: 'rgba(255, 255, 255, 0.05)',
+            cardBorder: 'rgba(255, 255, 255, 0.1)',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-utilities">
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    
+    body {
+      background-color: #051424;
+      color: white;
+      font-family: 'Inter', sans-serif;
+      /* Subtle radial gradient to mimic the design background glow */
+      background-image: 
+        radial-gradient(circle at 15% 50%, rgba(249, 115, 22, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.05) 0%, transparent 40%);
+    }
+  </style>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-between p-4 relative overflow-x-hidden">
+<!-- BEGIN: Header -->
+<header class="w-full flex justify-between items-center py-4 px-2 mb-8">
+<!-- Logo -->
+<div class="w-32">
+<img alt="Freela Agora Logo" class="w-full h-auto object-contain bg-white rounded p-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDscwMJi7q4Q-AeNR9w5acoAMnk8DxtyXsxXlWHcQvKGM18twQATzghe4pmiUNgdorwFDqUPI5n36oYlpWzV0xbOOprkZ8d-8fbi4B4gDAbF1gSgvuji9k7PqguMFVKTCayFqSKKOAFuVHu2D3gILz3vXd3bVJhtxkaajHTP8ZvrcRCM--OkSBLWrLA3FJUxK11-wC1YXcQvcW5xa56eJqDg-Kkc0jCBHER_YdLZ168qyNzbh5Yhu8ZWe1gVaSBxrNdy1A"/>
+</div>
+<!-- Nav Links (Terms) -->
+<nav>
+<a class="text-xs text-gray-300 hover:text-white transition-colors" href="/termos-de-uso.html">Termos de Uso</a>
+</nav>
+</header>
+<!-- END: Header -->
+<!-- BEGIN: Main Content -->
+<main class="w-full max-w-md flex flex-col items-center text-center flex-grow">
+<!-- Trust Badge -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-cardBorder bg-cardBg text-xs text-gray-300 mb-8">
+<i class="fa-solid fa-shield-halved text-emerald-400"></i>
+<span class="">Pagamento seguro com garantia (escrow) via Cora</span>
+</div>
+<!-- Hero Titles -->
+<h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-2 text-white">
+      Precisa de alguém?
+    </h1>
+<h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-brandOrange mb-6">
+      Chame aqui!
+    </h2>
+<!-- Hero Description -->
+<p class="text-sm sm:text-base text-gray-400 mb-8 max-w-sm mx-auto leading-relaxed">
+      O marketplace de contratação emergencial de freelancers para bares, restaurantes, buffets e eventos. Garçom, churrasqueiro, bartender — encontre quem precisa em minutos.
+    </p>
+<!-- Call to Action Buttons -->
+<div class="flex flex-col sm:flex-row w-full gap-4 mb-12 justify-center">
+<a class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-brandOrange hover:bg-orange-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors w-full sm:w-auto" href="/dashboard.html">
+<i class="fa-solid fa-arrow-right-to-bracket"></i>
+        Entrar
+      </a>
+<a class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-transparent border border-gray-600 hover:border-gray-400 text-white font-semibold py-3 px-6 rounded-lg transition-colors w-full sm:w-auto" href="/selecao-de-cadastro.html">
+<i class="fa-solid fa-user-plus"></i>
+        Cadastrar-se
+      </a>
+</div>
+<!-- Features Cards -->
+<section class="w-full flex flex-col gap-4 mb-12">
+<!-- Feature 1: Escrow -->
+<article class="bg-cardBg border border-cardBorder p-5 rounded-xl text-left flex flex-col items-start w-full">
+<div class="w-10 h-10 rounded-lg bg-obsidian border border-cardBorder flex items-center justify-center mb-3">
+<i class="fa-solid fa-wallet text-brandOrange"></i>
+</div>
+<h3 class="font-bold text-white mb-2">Garantia (Escrow)</h3>
+<p class="text-xs text-gray-400 leading-relaxed">Pagamento retido até a conclusão do serviço. Segurança para os dois lados.</p>
+</article>
+<!-- Feature 2: Schedule -->
+<article class="bg-cardBg border border-cardBorder p-5 rounded-xl text-left flex flex-col items-start w-full">
+<div class="w-10 h-10 rounded-lg bg-obsidian border border-cardBorder flex items-center justify-center mb-3">
+<i class="fa-regular fa-calendar text-brandOrange"></i>
+</div>
+<h3 class="font-bold text-white mb-2">Agenda de turnos</h3>
+<p class="text-xs text-gray-400 leading-relaxed">Freelancers definem disponibilidade por manhã, tarde e noite.</p>
+</article>
+<!-- Feature 3: Proximity -->
+<article class="bg-cardBg border border-cardBorder p-5 rounded-xl text-left flex flex-col items-start w-full">
+<div class="w-10 h-10 rounded-lg bg-obsidian border border-cardBorder flex items-center justify-center mb-3">
+<i class="fa-solid fa-location-dot text-brandOrange"></i>
+</div>
+<h3 class="font-bold text-white mb-2">Busca por proximidade</h3>
+<p class="text-xs text-gray-400 leading-relaxed">Só aparecem profissionais da sua cidade e região metropolitana.</p>
+</article>
+</section>
+</main>
+<!-- END: Main Content -->
+<!-- BEGIN: Footer -->
+<footer class="w-full text-center py-4 mt-auto">
+<p class="text-[10px] text-gray-600">FreelaAgora · Plataforma fintech de freelancers · 2026</p>
+</footer>
+<!-- END: Footer -->
+</body></html>

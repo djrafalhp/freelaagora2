@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mural de Vagas - Freela Agora</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#57677e",
+                      "outline": "#737688",
+                      "surface-tint": "#004ced",
+                      "tertiary-fixed-dim": "#b7c8e1",
+                      "surface-bright": "#f7f9fb",
+                      "primary": "#003ec7",
+                      "surface-dim": "#d8dadc",
+                      "on-secondary-fixed": "#00210c",
+                      "primary-container": "#0052ff",
+                      "surface-container": "#eceef0",
+                      "on-primary-fixed-variant": "#0038b6",
+                      "secondary-container": "#6afe9c",
+                      "on-primary-container": "#dfe3ff",
+                      "on-background": "#191c1e",
+                      "on-secondary-container": "#00743a",
+                      "on-tertiary-fixed": "#0b1c30",
+                      "inverse-surface": "#2d3133",
+                      "on-tertiary-container": "#d6e6ff",
+                      "background": "#f7f9fb",
+                      "surface-container-highest": "#e0e3e5",
+                      "inverse-on-surface": "#eff1f3",
+                      "surface-container-low": "#f2f4f6",
+                      "primary-fixed": "#dde1ff",
+                      "outline-variant": "#c3c5d9",
+                      "secondary-fixed": "#6afe9c",
+                      "on-error-container": "#93000a",
+                      "surface": "#f7f9fb",
+                      "on-surface": "#191c1e",
+                      "secondary-fixed-dim": "#4ae183",
+                      "inverse-primary": "#b7c4ff",
+                      "surface-variant": "#e0e3e5",
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed-variant": "#005228",
+                      "surface-container-high": "#e6e8ea",
+                      "tertiary": "#3f4f65",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "secondary": "#006d37",
+                      "primary-fixed-dim": "#b7c4ff",
+                      "tertiary-fixed": "#d3e4fe",
+                      "on-primary-fixed": "#001452",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed-variant": "#38485d",
+                      "on-surface-variant": "#434656"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "gutter": "16px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "xl": "32px",
+                      "margin-mobile": "16px",
+                      "lg": "24px",
+                      "sm": "8px",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "headline-xl": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-xl": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim docked full-width top-0 flat no shadows sticky z-40">
+<div class="flex justify-between items-center w-full px-margin-mobile py-sm">
+<button aria-label="Search" class="p-2 text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors rounded-full">
+<span class="material-symbols-outlined">search</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed">Freela Agora</h1>
+<button aria-label="Location" class="p-2 text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors rounded-full">
+<span class="material-symbols-outlined">location_on</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop py-md">
+<!-- Category Chips -->
+<section class="mb-xl overflow-x-auto no-scrollbar">
+<div class="flex gap-sm pb-2">
+<button class="px-md py-xs bg-primary-container text-on-primary-container font-label-md text-label-md rounded-full whitespace-nowrap shadow-sm hover:opacity-90 transition-opacity">
+                    Todas
+                </button>
+<button class="px-md py-xs bg-surface-container-high text-on-surface-variant font-label-md text-label-md rounded-full whitespace-nowrap shadow-sm border border-transparent hover:border-outline-variant transition-colors">
+                    TI
+                </button>
+<button class="px-md py-xs bg-surface-container-high text-on-surface-variant font-label-md text-label-md rounded-full whitespace-nowrap shadow-sm border border-transparent hover:border-outline-variant transition-colors">
+                    Transporte
+                </button>
+<button class="px-md py-xs bg-surface-container-high text-on-surface-variant font-label-md text-label-md rounded-full whitespace-nowrap shadow-sm border border-transparent hover:border-outline-variant transition-colors">
+                    Design
+                </button>
+<button class="px-md py-xs bg-surface-container-high text-on-surface-variant font-label-md text-label-md rounded-full whitespace-nowrap shadow-sm border border-transparent hover:border-outline-variant transition-colors">
+                    Manutenção
+                </button>
+<button class="px-md py-xs bg-surface-container-high text-on-surface-variant font-label-md text-label-md rounded-full whitespace-nowrap shadow-sm border border-transparent hover:border-outline-variant transition-colors">
+                    Atendimento
+                </button>
+</div>
+</section>
+<!-- Shift Cards Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-low overflow-hidden hover:shadow-[0px_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+<div class="h-32 w-full bg-surface-container-highest relative bg-cover bg-center" data-alt="A modern, brightly lit point of sale terminal in a busy retail environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAhsMJ9hkCyXaVZ7-1yDrADfO8AtvkiYsT7FSHTlA8PdEanVUJWr5Ej7Y2GI2i-GSdbeQnBl7HwgvT0eAU52JzS1maI50F7wPQOzLVoJ7b1GmPef9kYvMiuCpmdeQMlTL5rNIj2FmBh67trAFS3keTp9DquecmN4l3YmuCy3uj_idBy0cpTd0hVN-2ynerUsGbRLwv9MlVR_kPV7udHXPfhVedHSV2qJBkbCan7Vy2fWQCAe09gYOuZw')">
+<div class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-1 rounded-md flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface">Urgente</span>
+</div>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-sm">
+<span class="inline-block px-2 py-1 bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm rounded-md">TI</span>
+<span class="font-headline-md text-headline-md text-primary">R$ 150,00</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Técnico de TI para Manutenção de PDV</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Supermercado Central</p>
+<div class="flex flex-col gap-xs mb-md">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="font-body-sm text-body-sm">Hoje, 14:00 - 18:00</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="font-body-sm text-body-sm">Centro (2.5 km)</span>
+</div>
+</div>
+<button class="w-full py-2 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-on-primary-fixed-variant transition-colors">
+                        Candidatar-se
+                    </button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-low overflow-hidden hover:shadow-[0px_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+<div class="h-32 w-full bg-surface-container-highest relative bg-cover bg-center" data-alt="A clean, modern delivery van parked in a bright, suburban street setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAg7dTb9WSMdgSieJaERudgcXZL44DdFq9LcVLgVadEXvZp2HPrUHtUedN2bVW7V9AdeJp4Qxhpu8PcjKqmjK0RZl4W7GwSNqG233qyABqfu1evh-6O2TZ1rGA0VpcjqolKejisPC4-eZaFfuY6z9oZOoo98XQzg3hAtqJWl3UFx0yTuXMzb1YMJg89d3J81W4Pw-vZPWnJmLOsO4Wd5wEeaTXNfedoL0CTIlJQ9VnAoxMJf5lJiYAsQ')">
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-sm">
+<span class="inline-block px-2 py-1 bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm rounded-md">Transporte</span>
+<span class="font-headline-md text-headline-md text-primary">R$ 120,00</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Motorista Entregador - Rota Norte</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Logística Express</p>
+<div class="flex flex-col gap-xs mb-md">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="font-body-sm text-body-sm">Amanhã, 08:00 - 12:00</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="font-body-sm text-body-sm">Zona Norte (5.0 km)</span>
+</div>
+</div>
+<button class="w-full py-2 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-on-primary-fixed-variant transition-colors">
+                        Candidatar-se
+                    </button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-low overflow-hidden hover:shadow-[0px_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+<div class="h-32 w-full bg-surface-container-highest relative bg-cover bg-center" data-alt="A neat, organized customer service desk in a modern corporate building lobby." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDfRc4YA67ApxyYRfiwjwLAdWYeUC0tSrVK0k2aCO1CK432_p8dvbH1x_mFMnbLM4KuujNKl94AA0xpMfeotLSRbepoGUchSNWnrRgrK-55lLSYNa6Grr70WhqECQXUX_99L9PTXlqv0kEueKm4Lr0tdQVZdFWlS7hIiRCJJ4SvDyAgm6IKKsM3zGZFqS--PSjyz_dnSakjmwAR3B1wKrXJZqsPbTWmFlk6kQfe3SPF7XzZ3iWGDKeNlQ')">
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-sm">
+<span class="inline-block px-2 py-1 bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm rounded-md">Atendimento</span>
+<span class="font-headline-md text-headline-md text-primary">R$ 90,00</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Recepcionista Bilingue para Evento</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Centro de Convenções</p>
+<div class="flex flex-col gap-xs mb-md">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="font-body-sm text-body-sm">Sab, 18:00 - 22:00</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="font-body-sm text-body-sm">Sul (8.2 km)</span>
+</div>
+</div>
+<button class="w-full py-2 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-on-primary-fixed-variant transition-colors">
+                        Candidatar-se
+                    </button>
+</div>
+</article>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-xs pb-sm pt-xs bg-surface-container-lowest dark:bg-inverse-surface shadow-[0_-4px_12px_rgba(0,0,0,0.05)] dark:shadow-none rounded-t-xl">
+<button class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-fixed-variant text-on-primary-container dark:text-on-primary rounded-full px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant scale-90 transition-all duration-150">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-sm text-label-sm mt-1">Mural</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">assignment_ind</span>
+<span class="font-label-sm text-label-sm mt-1">Candidaturas</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-label-sm text-label-sm mt-1">Notificações</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm mt-1">Perfil</span>
+</button>
+</nav>
+</body></html>

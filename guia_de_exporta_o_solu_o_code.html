@@ -1,0 +1,25 @@
+# Guia de Exportação Definitivo: Resolvendo o Problema de Pastas "code.html"
+
+O sistema de exportação gera subpastas quando encontra redundâncias no empacotamento. Para subir seu projeto na Vercel sem erros, siga EXATAMENTE estes passos:
+
+### 1. Extração e Limpeza
+- Baixe o ZIP e extraia os arquivos no seu computador.
+- Você verá várias pastas. **Ignore os nomes das pastas.** 
+- Entre em cada pasta, pegue o arquivo `code.html` e mova-o para a pasta principal (raiz).
+- **RENOMEIE** os arquivos imediatamente após movê-los:
+  - O arquivo da tela "index.html (Página Inicial)" deve se chamar: `index.html`
+  - O arquivo da tela "dashboard.html (Dashboard)" deve se chamar: `dashboard.html`
+  - O arquivo da tela "mural.html (Mural de Vagas)" deve se chamar: `mural.html`
+  - O arquivo da tela "perfil.html (Perfil)" deve se chamar: `perfil.html`
+
+### 2. Estrutura de Ativos (Imagens)
+- Se houver uma pasta de imagens, coloque-a também na raiz.
+- Se as imagens estiverem dentro das subpastas, mova-as todas para uma única pasta chamada `/assets` na raiz.
+
+### 3. Arquivo Vercel
+- Certifique-se de que o arquivo `vercel.json` ({{DATA:DOCUMENT:DOCUMENT_11}}) está na raiz junto com o seu novo `index.html`.
+
+### 4. Upload para GitHub/Vercel
+- No seu repositório do GitHub, você deve ver apenas os arquivos .html soltos e o vercel.json. **Não deve haver subpastas chamadas 'code' no seu GitHub.**
+
+Com esta estrutura "achatada", a Vercel identificará o `index.html` e seu site funcionará perfeitamente.

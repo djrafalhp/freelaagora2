@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Perfil do Freelancer - Freela Agora</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#57677e",
+                        "outline": "#737688",
+                        "surface-tint": "#004ced",
+                        "tertiary-fixed-dim": "#b7c8e1",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#003ec7",
+                        "surface-dim": "#d8dadc",
+                        "on-secondary-fixed": "#00210c",
+                        "primary-container": "#0052ff",
+                        "surface-container": "#eceef0",
+                        "on-primary-fixed-variant": "#0038b6",
+                        "secondary-container": "#6afe9c",
+                        "on-primary-container": "#dfe3ff",
+                        "on-background": "#191c1e",
+                        "on-secondary-container": "#00743a",
+                        "on-tertiary-fixed": "#0b1c30",
+                        "inverse-surface": "#2d3133",
+                        "on-tertiary-container": "#d6e6ff",
+                        "background": "#f7f9fb",
+                        "surface-container-highest": "#e0e3e5",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-container-low": "#f2f4f6",
+                        "primary-fixed": "#dde1ff",
+                        "outline-variant": "#c3c5d9",
+                        "secondary-fixed": "#6afe9c",
+                        "on-error-container": "#93000a",
+                        "surface": "#f7f9fb",
+                        "on-surface": "#191c1e",
+                        "secondary-fixed-dim": "#4ae183",
+                        "inverse-primary": "#b7c4ff",
+                        "surface-variant": "#e0e3e5",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#005228",
+                        "surface-container-high": "#e6e8ea",
+                        "tertiary": "#3f4f65",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#006d37",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "tertiary-fixed": "#d3e4fe",
+                        "on-primary-fixed": "#001452",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#38485d",
+                        "on-surface-variant": "#434656"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "gutter": "16px",
+                        "xs": "4px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #f7f9fb; }
+        .shadow-soft { box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-24 md:pb-0 font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim docked full-width top-0 flat no shadows flex justify-between items-center w-full px-margin-mobile py-sm md:hidden sticky z-40">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed mr-2 cursor-pointer">search</span>
+</div>
+<div class="text-headline-md font-headline-md text-primary dark:text-primary-fixed font-bold tracking-tight">Freela Agora</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed cursor-pointer">location_on</span>
+</div>
+</header>
+<!-- Desktop Nav (Hidden on mobile) -->
+<header class="hidden md:flex bg-surface-container-lowest border-b border-surface-container-high py-4 px-margin-desktop items-center justify-between sticky top-0 z-50">
+<div class="text-headline-lg font-headline-lg text-primary font-bold tracking-tight">Freela Agora</div>
+<nav class="flex gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="/mural.html">Mural</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="/candidaturas.html">Candidaturas</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="/notificacoes.html">Notificações</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="/perfil.html">Perfil</a>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<!-- Profile Header -->
+<div class="flex flex-col items-center mb-xl bg-surface-container-lowest p-lg rounded-xl shadow-soft">
+<div class="relative mb-4">
+<img class="w-32 h-32 rounded-full object-cover border-4 border-surface-container-lowest shadow-md" data-alt="A professional headshot of a young adult freelancer with a friendly and confident smile. They are wearing modern, smart-casual attire. The background is a slightly blurred, bright, and modern co-working space. The lighting is soft, natural, and flattering, emphasizing a trustworthy and capable persona. High quality photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB94MMb5-vQh9tdUxeIi70jG_9hq1MODLsIFQKij-Lw4_NF_WIF3BlEv2S0f-VcqRPRE0iKztBgzKIKL_FsJwzTuPaftJiiAzhSQdbBDFD23GBl_3wx8yOsHJMIq0sRNhXzjoxcUibeqdZu3VCiCrsL9JDu_LtbMSjPdngffA9UI2mABqlTUhFJCLjWQ9F4nX4-nxVb-VhRGBgtfwk-HgeqTAkq-P7jNj8ujvKeYpiLhzaB5X29oO9Xdw"/>
+<div class="absolute bottom-0 right-0 bg-secondary text-on-secondary rounded-full p-1 border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs">Ana Silva</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">Bartender Especialista</p>
+<div class="flex items-center gap-1 mb-md">
+<span class="material-symbols-outlined text-[#FFC107]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#FFC107]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#FFC107]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#FFC107]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#FFC107]">star_half</span>
+<span class="font-label-md text-label-md text-on-surface-variant ml-2">4.8 (124 avaliações)</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+<!-- Left Column: Categories & Promo -->
+<div class="md:col-span-1 flex flex-col gap-xl">
+<!-- VIP Promo Banner -->
+<div class="bg-gradient-to-br from-primary-container to-primary rounded-xl p-lg shadow-soft text-on-primary-container relative overflow-hidden">
+<div class="absolute top-0 right-0 opacity-10 pointer-events-none transform translate-x-1/4 -translate-y-1/4">
+<span class="material-symbols-outlined text-9xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold uppercase tracking-wider text-secondary-container">Plano Prata</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2 text-on-primary">Torne-se VIP</h3>
+<p class="font-body-sm text-body-sm mb-4 text-on-primary-container">Selecione mais categorias e receba convites exclusivos para os melhores turnos.</p>
+<button class="bg-on-primary text-primary font-label-md text-label-md py-2 px-4 rounded-full w-full hover:bg-surface-bright transition-colors shadow-sm">
+                            Fazer Upgrade
+                        </button>
+</div>
+</div>
+<!-- Minhas Categorias -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-soft border border-surface-container-highest">
+<div class="flex justify-between items-center mb-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Minhas Categorias</h2>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface-variant px-2 py-1 rounded-full">2/2</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-md">
+<div class="bg-surface-container-low text-on-surface px-3 py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 border border-surface-variant">
+<span class="material-symbols-outlined text-sm">local_bar</span> Bartender
+                        </div>
+<div class="bg-surface-container-low text-on-surface px-3 py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 border border-surface-variant">
+<span class="material-symbols-outlined text-sm">restaurant</span> Garçom
+                        </div>
+</div>
+<button class="w-full border border-outline text-primary font-label-md text-label-md py-2 rounded-lg hover:bg-surface-container-lowest transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span> Gerenciar Categorias
+                    </button>
+</div>
+</div>
+<!-- Right Column: History -->
+<div class="md:col-span-2">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md">Histórico Recente</h2>
+<div class="flex flex-col gap-4">
+<!-- Shift Card 1: Pago -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-soft border border-surface-container-highest flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div class="flex items-start gap-4">
+<div class="bg-surface-container p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">local_bar</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Bartender Sênior</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">storefront</span> Clube XYZ • 12 Out, 20:00 - 04:00
+                                </p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2 w-full sm:w-auto">
+<span class="font-headline-md text-headline-md text-on-surface">R$ 250</span>
+<span class="bg-[#E6F4EA] text-[#137333] font-label-sm text-label-sm px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">check_circle</span> Pago
+                            </span>
+</div>
+</div>
+<!-- Shift Card 2: Concluído -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-soft border border-surface-container-highest flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div class="flex items-start gap-4">
+<div class="bg-surface-container p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Garçom Evento Corporativo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">storefront</span> Centro de Convenções • 10 Out, 10:00 - 18:00
+                                </p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2 w-full sm:w-auto">
+<span class="font-headline-md text-headline-md text-on-surface">R$ 180</span>
+<span class="bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">task_alt</span> Concluído
+                            </span>
+</div>
+</div>
+<!-- Shift Card 3: Check-in -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-soft border border-surface-container-highest flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex items-start gap-4 pl-2">
+<div class="bg-primary-container p-3 rounded-lg text-on-primary-container">
+<span class="material-symbols-outlined">local_bar</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Bartender Auxiliar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">storefront</span> Bar do João • Hoje, 18:00 - 00:00
+                                </p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2 w-full sm:w-auto">
+<span class="font-headline-md text-headline-md text-on-surface">R$ 150</span>
+<span class="bg-[#FFF8E1] text-[#F57F17] font-label-sm text-label-sm px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">how_to_reg</span> Check-in feito
+                            </span>
+</div>
+</div>
+<button class="w-full text-center font-label-md text-label-md text-primary mt-sm hover:underline py-2">
+                        Ver todo o histórico
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-xs pb-sm pt-xs md:hidden shadow-lg dark:shadow-none bg-surface-container-lowest dark:bg-inverse-surface rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant" href="/mural.html">
+<span class="material-symbols-outlined mb-1">grid_view</span>
+<span class="font-label-sm text-label-sm">Mural</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant" href="/candidaturas.html">
+<span class="material-symbols-outlined mb-1">assignment_ind</span>
+<span class="font-label-sm text-label-sm">Candidaturas</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant" href="/notificacoes.html">
+<span class="material-symbols-outlined mb-1">notifications</span>
+<span class="font-label-sm text-label-sm">Notificações</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-fixed-variant text-on-primary-container dark:text-on-primary rounded-full px-4 py-1 Active: scale-90 transition-all duration-150" href="/perfil.html">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-sm text-label-sm">Perfil</span>
+</a>
+</nav>
+</body></html>
